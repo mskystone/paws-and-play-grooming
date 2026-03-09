@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paws & Play Mobile Grooming | Dallas, TX</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Nunito', sans-serif; color: #2d1b69; background: #fff; }
+
+  .demo-banner {
+    background: #f97316;
+    color: #fff;
+    text-align: center;
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 700;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+  }
+  .demo-banner a { color: #fff; text-decoration: underline; }
+
+  nav {
+    background: #fff;
+    padding: 18px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 12px rgba(249,115,22,0.1);
+  }
+  .logo { font-size: 26px; font-weight: 900; color: #f97316; }
+  .logo span { color: #2d1b69; }
+  .nav-links a { color: #888; text-decoration: none; margin-left: 24px; font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; }
+  .nav-links a:hover { color: #f97316; }
+
+  .hero {
+    background: linear-gradient(135deg, #fff7ed 0%, #ffedd5 100%);
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .hero-tag { font-size: 14px; font-weight: 700; color: #f97316; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 20px; }
+  .hero h1 { font-size: 58px; font-weight: 900; color: #2d1b69; line-height: 1.1; margin-bottom: 16px; }
+  .hero h1 span { color: #f97316; }
+  .hero-sub { font-size: 18px; color: #888; max-width: 540px; margin: 0 auto 40px; line-height: 1.7; font-weight: 600; }
+  .cta-row { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .btn-orange { background: #f97316; color: #fff; padding: 14px 36px; font-size: 16px; font-weight: 800; letter-spacing: 1px; text-decoration: none; border-radius: 50px; }
+  .btn-orange:hover { background: #ea6a0a; }
+  .btn-outline { background: transparent; color: #f97316; padding: 14px 36px; font-size: 16px; font-weight: 800; text-decoration: none; border-radius: 50px; border: 3px solid #f97316; }
+
+  .badges {
+    background: #2d1b69;
+    padding: 32px 40px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    flex-wrap: wrap;
+  }
+  .badge { color: #fff; text-align: center; }
+  .badge-icon { font-size: 28px; margin-bottom: 4px; }
+  .badge-text { font-size: 14px; font-weight: 700; color: #ffedd5; }
+
+  .services {
+    background: #fff;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .services h2 { font-size: 40px; font-weight: 900; color: #2d1b69; margin-bottom: 8px; }
+  .orange-line { width: 60px; height: 4px; background: #f97316; margin: 0 auto 48px; border-radius: 4px; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; max-width: 980px; margin: 0 auto; }
+  .service-card { background: #fff7ed; padding: 32px 20px; border-radius: 16px; text-align: center; }
+  .service-icon { font-size: 40px; margin-bottom: 12px; }
+  .service-card h3 { font-size: 18px; font-weight: 800; color: #2d1b69; margin-bottom: 8px; }
+  .service-card p { font-size: 14px; color: #888; line-height: 1.6; font-weight: 600; }
+
+  .about {
+    background: #f97316;
+    color: #fff;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .about h2 { font-size: 40px; font-weight: 900; margin-bottom: 20px; }
+  .about p { font-size: 17px; max-width: 620px; margin: 0 auto 16px; line-height: 1.8; opacity: 0.92; font-weight: 600; }
+
+  .contact {
+    background: #fff7ed;
+    padding: 80px 40px;
+    text-align: center;
+  }
+  .contact h2 { font-size: 40px; font-weight: 900; color: #2d1b69; margin-bottom: 8px; }
+  .contact-sub { color: #888; margin-bottom: 48px; font-weight: 600; }
+  .contact-grid { display: flex; justify-content: center; gap: 60px; flex-wrap: wrap; margin-bottom: 40px; }
+  .contact-item .label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #f97316; margin-bottom: 8px; font-weight: 800; }
+  .contact-item .value { font-size: 16px; color: #2d1b69; font-weight: 700; }
+
+  footer { background: #2d1b69; color: #c7b7f5; text-align: center; padding: 24px; font-size: 13px; font-weight: 700; }
+
+  @media (max-width: 768px) {
+    .hero h1 { font-size: 36px; }
+    .badges { gap: 32px; }
+    .contact-grid { flex-direction: column; gap: 24px; }
+    nav { flex-direction: column; gap: 12px; }
+  }
+</style>
+</head>
+<body>
+
+<div class="demo-banner">
+  🐾 WEBSITE PREVIEW — Contact <a href="mailto:morgan@skystonedigital.com">morgan@skystonedigital.com</a> to claim this site
+</div>
+
+<nav>
+  <div class="logo">🐾 Paws <span>& Play</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#contact">Book Now</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <p class="hero-tag">🚐 We Come to You · Lakewood & Dallas, TX</p>
+  <h1>Your Pup Deserves<br><span>5-Star Grooming</span></h1>
+  <p class="hero-sub">Stress-free mobile grooming — we bring the salon right to your driveway so your fur baby stays comfortable.</p>
+  <div class="cta-row">
+    <a href="#contact" class="btn-orange">Book a Groom</a>
+    <a href="#services" class="btn-outline">Our Services</a>
+  </div>
+</section>
+
+<div class="badges">
+  <div class="badge"><div class="badge-icon">🐕</div><div class="badge-text">All Breeds Welcome</div></div>
+  <div class="badge"><div class="badge-icon">🚐</div><div class="badge-text">Fully Mobile Unit</div></div>
+  <div class="badge"><div class="badge-icon">🌿</div><div class="badge-text">Pet-Safe Products</div></div>
+  <div class="badge"><div class="badge-icon">⭐</div><div class="badge-text">5-Star Rated</div></div>
+</div>
+
+<section class="services" id="services">
+  <h2>Grooming Services</h2>
+  <div class="orange-line"></div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">🛁</div>
+      <h3>Bath & Brush</h3>
+      <p>Shampoo, conditioner, blow-dry, brush-out, and ear cleaning.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">✂️</div>
+      <h3>Full Groom</h3>
+      <p>Complete breed cut, bath, blow-dry, nail trim, and ear clean.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">💅</div>
+      <h3>Nail Trim</h3>
+      <p>Safe, stress-free nail trimming and filing for every breed.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">😺</div>
+      <h3>Cat Grooming</h3>
+      <p>Gentle, specialized grooming for our feline friends too!</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🌸</div>
+      <h3>De-shedding Treatment</h3>
+      <p>Reduce shedding by up to 80% with our deep conditioning treatment.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🦷</div>
+      <h3>Teeth Brushing</h3>
+      <p>Add-on teeth brushing to keep your pup's smile fresh and healthy.</p>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <h2>Meet Your Groomer</h2>
+  <p>Hi, I'm Keisha! I've been grooming dogs and cats in the Dallas area for 9 years. I started Paws & Play because I wanted to offer dogs the calm, one-on-one attention that a busy salon just can't provide.</p>
+  <p>Every appointment is private — just me, my mobile unit, and your fur baby. No cage drying, no unnecessary stress, no waiting around. Just a happy, clean pup returned to your door.</p>
+</section>
+
+<section class="contact" id="contact">
+  <h2>Ready to Book? 🐾</h2>
+  <p class="contact-sub">Text or call — spots fill up fast!</p>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <div class="label">Phone / Text</div>
+      <div class="value">(214) 555-0354</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Email</div>
+      <div class="value">pawsandplaydfw@gmail.com</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Service Area</div>
+      <div class="value">Lakewood & Dallas, TX</div>
+    </div>
+    <div class="contact-item">
+      <div class="label">Hours</div>
+      <div class="value">Tue–Sat: 8am – 5pm</div>
+    </div>
+  </div>
+  <a href="tel:2145550354" class="btn-orange">Call / Text to Book</a>
+</section>
+
+<footer>
+  &copy; 2026 Paws & Play Mobile Grooming · Lakewood, Dallas TX · pawsandplaydfw@gmail.com
+</footer>
+
+</body>
+</html>
